@@ -1,0 +1,7 @@
+category,discount_band,order_lines,profit,margin_pct
+Cables,30% or less,2077,692469.67,42.47
+Controllers,30% or less,1745,1344674.64,24.68
+Controllers,over 30%,313,-58037.82,-8.47
+Safety Gear,30% or less,2031,1049940.4,35.87
+Sensors,30% or less,1967,474656.18,33.58
+Tools,30% or less,2078,443363.1,28.82
